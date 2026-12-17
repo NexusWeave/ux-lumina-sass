@@ -16,7 +16,8 @@
       "generator",
       "documentation",
       "workspace",
-      "WCAG"
+      "WCAG",
+      "test"
     ]
   }
 }

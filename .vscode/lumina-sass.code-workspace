@@ -15,7 +15,9 @@
       "schema",
       "generator",
       "documentation",
-      "workspace"
+      "workspace",
+      "WCAG",
+      "test"
     ]
   }
 }

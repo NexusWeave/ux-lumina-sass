@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [4.14.3](https://github.com/NexusWeave/ux-lumina-sass/compare/v4.14.2...v4.14.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **buttons:** Enforce 2.75rem minimum touch target size for WCAG compliance. ([7f85559](https://github.com/NexusWeave/ux-lumina-sass/commit/7f85559e57ef671d078e1d53746d41be76f9141a))
+* **WCAG:** 🐛 enforce 2.75 minimum touch target size for WCAG compliance. ([a8e0ff9](https://github.com/NexusWeave/ux-lumina-sass/commit/a8e0ff920cf9f162a80a9e56d14a8f208d8db3f2))
+
 ### [4.14.2](https://github.com/NexusWeave/ux-lumina-sass/compare/v4.14.1...v4.14.2) (2026-11-13)
 
 ### [4.14.1](https://github.com/NexusWeave/ux-lumina-sass/compare/v4.14.0...v4.14.1) (2026-11-12)
